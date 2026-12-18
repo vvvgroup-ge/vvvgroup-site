@@ -50,7 +50,9 @@ header .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);m
 header nav{display:flex;gap:22px;font-size:15px}header nav a{text-decoration:none;color:#e7e0cf}header nav a:hover{color:var(--gold)}
 .langs{display:flex;gap:2px;flex:none}.langs a{white-space:nowrap}.langs a{text-decoration:none;font-size:13px;padding:8px 8px;border-radius:4px;color:#cfd8d2;min-width:36px;text-align:center}.langs a[aria-current]{background:#ffffff1a;color:var(--gold)}
 header .btn{min-height:40px;padding:0 16px}
-@media(max-width:1020px){header nav{display:none}}@media(max-width:600px){header .btn{display:none}.brand small{display:none}.brand b{font-size:16px;letter-spacing:1px}.brand svg{width:34px;height:25px}header .in{gap:10px}.langs a{min-width:0;padding:8px 6px}}
+header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrink:0}.brand{flex-shrink:1;min-width:0}
+@media(max-width:1320px){.brand small{display:none}header nav{gap:16px}header .in{gap:14px}}
+@media(max-width:1020px){header nav{display:none}}@media(max-width:1140px){header nav:lang(ka){display:none}}@media(max-width:600px){header .btn{display:none}.brand small{display:none}.brand b{font-size:16px;letter-spacing:1px}.brand svg{width:34px;height:25px}header .in{gap:10px}.langs a{min-width:0;padding:8px 6px}}
 </style>
 <header><div class="in">
 <a class="brand" href="../zh/"><svg viewBox="0 0 60 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M1 4h12l17 35L47 4h12L39 39 22 4h16L21 39Z"/></svg><span><b>VVV GROUP</b><small>INTERNATIONAL TRADE &amp; EXPORT</small></span></a>
