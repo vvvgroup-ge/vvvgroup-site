@@ -17,6 +17,8 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="VVV Group">
 <meta property="og:title" content="VVV Group | Georgian wine for importers"><meta property="og:description" content="VVV Group supplies Georgian wine to importers and distributors: 25 wines from Kakheti and Racha, qvevri and amber wines, samples and quotations on request.">
 <meta property="og:url" content="https://vvvgroup.ge/">
+<meta property="og:image" content="https://vvvgroup.ge/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c2922'/%3E%3Cpath d='M3 14h12l17 35 17-35h12L41 49 24 14h16L23 49Z' fill='none' stroke='%23e3c27e' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/fonts/base.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "VVV Group", "url": "https://vvvgroup.ge/", "email": "info@vvvgroup.ge", "telephone": "+995579236479", "address": {"@type": "PostalAddress", "addressCountry": "GE"}}</script>
@@ -58,26 +60,26 @@ header .btn{min-height:40px;padding:0 16px}
 </div></header>
 
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(36px,5vw,72px)}
-.hero .k{color:var(--gold);font-size:15px}
-.hero h1{font-size:clamp(40px,5.6vw,68px);margin:14px 0 20px;color:#fbf6e8}
-.hero .lead{color:#cfd8cf}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 34px}
-.stats{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid #ffffff22;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:#0c2922;padding:0 max(5vw,16px)}
+.hero video,.hero .hp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,41,34,.94) 0%,rgba(12,41,34,.78) 45%,rgba(12,41,34,.25) 100%),linear-gradient(0deg,rgba(12,41,34,.9) 0%,rgba(12,41,34,0) 45%)}
+.hero .in{position:relative;z-index:1;width:100%;padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(36px,5vw,64px)}
+.hero .tx{max-width:680px}
+.hero .k{color:var(--gold);font-size:15px;letter-spacing:.04em}
+.hero h1{font-size:clamp(38px,5.4vw,70px);line-height:1.06;margin:14px 0 20px;color:#fbf6e8}
+.hero .lead{color:#dbe3dc;font-size:clamp(17px,1.6vw,20px)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
+.stats{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid #ffffff2e;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:900px}
 .stats b{display:block;font:600 34px/1 var(--serif);color:var(--gold)}.stats span{font-size:14px;color:#c4cfc8}
-.hv{margin:0;justify-self:end;width:min(100%,520px);aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#1c3a2f}
-.hv video{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hv{order:-1;width:100%;aspect-ratio:auto;height:min(60vw,360px)}}
+@media(max-width:760px){.hero{min-height:0}.hero:after{background:linear-gradient(0deg,rgba(12,41,34,.97) 0%,rgba(12,41,34,.88) 60%,rgba(12,41,34,.55) 100%)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="dark band" style="padding-top:0;padding-bottom:0"><div class="in hero">
-<div>
-<p class="k">International trade · Georgia</p>
-<h1>From Georgia to the world</h1>
-<p class="lead">25 Georgian wines from partner wineries in Kakheti and Racha, plus chacha, tea and hazelnuts, for importers and distributors.</p>
+<section class="dark hero"><img class="hp" src="assets/hero-poster.jpg" alt="" aria-hidden="true"><video id="hv" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-label="Vineyard in Georgia"><source src="assets/hero.mp4" type="video/mp4"></video><div class="in"><div class="tx">
+<p class="k">Georgian wine supplier · Tbilisi</p>
+<h1>Georgian wine for importers and distributors</h1>
+<p class="lead">25 wines from Kakheti and Racha: classics, naturally semi-sweet reds, qvevri and amber wines. Plus chacha, tea and hazelnuts. Tasting samples and an individual quotation for your market.</p>
 <div class="acts"><a class="btn p" href="#wines">View the wines <span aria-hidden="true">↓</span></a><a class="btn o" href="files/VVV-Group-Wine-Portfolio-EN.pdf">Download catalogue (PDF)</a></div>
-<ul class="stats"><li><b>25</b><span>wines in the portfolio</span></li><li><b>2</b><span>regions: Kakheti and Racha</span></li><li><b>10</b><span>bottles in a tasting set</span></li></ul>
 </div>
-<figure class="hv"><video autoplay muted loop playsinline preload="metadata" poster="assets/vineyard-poster.jpg" aria-label="Vineyard in Georgia"><source src="assets/vineyard.mp4" type="video/mp4"></video></figure>
+<ul class="stats"><li><b>25</b><span>wines in the portfolio</span></li><li><b>2</b><span>regions: Kakheti and Racha</span></li><li><b>10</b><span>bottles in a tasting set</span></li></ul>
 </div></section>
 
 <style>
@@ -101,6 +103,21 @@ header .btn{min-height:40px;padding:0 16px}
 .nt{font-size:15px;margin-top:6px}
 .ask{margin-top:auto;padding-top:10px;font-weight:600;font-size:14px;color:var(--acc);text-decoration:none;align-self:flex-start;min-height:32px;display:inline-flex;align-items:end}.ask:hover{text-decoration:underline}
 .note{font-size:14px;color:var(--mut);margin-top:14px}
+.ctab tr.wine{display:table-row;background:none;border:0;border-radius:0;padding:0}
+.ctab tr.wine:hover td{background:light-dark(#faf5e8,#163328)}
+.ctab table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.ctab th{text-align:left;font:600 13px var(--sans);color:var(--mut);text-transform:uppercase;letter-spacing:.05em;padding:12px 16px;border-bottom:1px solid var(--line)}
+.ctab td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ctab tr:last-child td{border-bottom:0}
+.ctab .tn{white-space:nowrap}.ctab .tn .btl{width:14px;height:38px;display:inline-block;vertical-align:middle;margin-right:12px}.ctab h4{font-size:18px;display:inline;vertical-align:middle;white-space:normal}
+.hero h1:lang(ka){font-size:clamp(30px,3.9vw,52px);line-height:1.2}
+.ctab .st i{font-style:normal;font-weight:500;font-size:12px;padding:1px 8px;border-radius:10px;background:light-dark(#efe7d2,#1b3a2f);color:var(--ink);margin-left:6px;white-space:nowrap}
+.ctab .ta{text-align:right;white-space:nowrap}.ctab .ask{margin:0;padding:0;min-height:0}
+.ctab tr[hidden]{display:none}
+.ctab.clip tr.more{display:none}
+.showall{display:none;margin:14px auto 0;min-height:44px;padding:0 22px;border-radius:22px;border:1px solid var(--g);background:transparent;color:var(--g);font:600 15px var(--sans);cursor:pointer}
+.ctab.clip .showall{display:block}
+@media(max-width:760px){.ctab thead{display:none}.ctab table,.ctab tbody{display:block;border:0;background:none}.ctab tr.wine,.ctab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:8px}.ctab.clip tr.more{display:none}.ctab tr[hidden]{display:none}.ctab td{border:0;padding:0}.ctab .tn{grid-column:1}.ctab .ta{grid-column:2;grid-row:1;align-self:center}.ctab .st,.ctab .or{grid-column:1/-1;padding-left:26px;font-size:14px}}
 .empty{color:var(--mut);padding:10px 0}
 </style>
 <section class="band" id="wines"><div class="in">
@@ -161,82 +178,7 @@ header .btn{min-height:40px;padding:0 16px}
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Kakhuri%20Mtsvivani%20%28Signature%20Selection%29">Request <span aria-hidden="true">→</span></a></div></article></div>
 <p class="empty" hidden>No wines in this category.</p>
 <div class="coll"><h3>Core portfolio</h3><span>Classic, semi-sweet and qvevri</span></div>
-<div class="grid" data-g><article class="wine" data-cat="white">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Rkatsiteli</h4>
-<p class="st">Dry white</p>
-<p class="or">Rkatsiteli · Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Rkatsiteli">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Tsinandali</h4>
-<p class="st">Dry white</p>
-<p class="or">Rkatsiteli, Mtsvane · Tsinandali</p><ul class="chips"><li>PDO</li></ul>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Tsinandali">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Khikhvi</h4>
-<p class="st">Dry white</p>
-<p class="or">Khikhvi · Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Khikhvi">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Mtsvane</h4>
-<p class="st">Dry white</p>
-<p class="or">Kakhuri Mtsvane · Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Mtsvane">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Kakheti White Blend</h4>
-<p class="st">Dry white</p>
-<p class="or">Native white varieties · Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Kakheti%20White%20Blend">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Saperavi</h4>
-<p class="st">Dry red</p>
-<p class="or">Saperavi · Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Saperavi">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Mukuzani</h4>
-<p class="st">Dry red</p>
-<p class="or">Saperavi · Mukuzani</p><ul class="chips"><li>PDO</li></ul>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Mukuzani">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Saperavi Premium</h4>
-<p class="st">Dry red</p>
-<p class="or">Saperavi · Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Saperavi%20Premium">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white sweet">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Alazani Valley White</h4>
-<p class="st">Semi-sweet white</p>
-<p class="or">Alazani Valley</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Alazani%20Valley%20White">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red sweet">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Alazani Valley Red</h4>
-<p class="st">Semi-sweet red</p>
-<p class="or">Alazani Valley</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Alazani%20Valley%20Red">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Pirosmani White</h4>
-<p class="st">Semi-dry white</p>
-<p class="or">Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Pirosmani%20White">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Pirosmani Red</h4>
-<p class="st">Semi-dry red</p>
-<p class="or">Kakheti</p>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Pirosmani%20Red">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red sweet">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Kindzmarauli</h4>
-<p class="st">Naturally semi-sweet red</p>
-<p class="or">Saperavi · Kindzmarauli</p><ul class="chips"><li>PDO</li></ul>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Kindzmarauli">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="white qvevri">
-<svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Rkatsiteli Qvevri</h4>
-<p class="st">Dry white</p>
-<p class="or">Rkatsiteli · Kakheti</p><ul class="chips"><li>Qvevri</li></ul>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Rkatsiteli%20Qvevri">Request <span aria-hidden="true">→</span></a></div></article><article class="wine" data-cat="red qvevri">
-<svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>Saperavi Qvevri</h4>
-<p class="st">Dry red</p>
-<p class="or">Saperavi · Kakheti</p><ul class="chips"><li>Qvevri</li></ul>
-
-<a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Saperavi%20Qvevri">Request <span aria-hidden="true">→</span></a></div></article></div>
+<div class="ctab clip" data-g><table><thead><tr><th>Wine</th><th>Style</th><th>Grape · origin</th><th></th></tr></thead><tbody><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Rkatsiteli</h4></td><td class="st">Dry white</td><td class="or">Rkatsiteli · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Rkatsiteli">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Tsinandali</h4></td><td class="st">Dry white <i>PDO</i></td><td class="or">Rkatsiteli, Mtsvane · Tsinandali</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Tsinandali">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Khikhvi</h4></td><td class="st">Dry white</td><td class="or">Khikhvi · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Khikhvi">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Mtsvane</h4></td><td class="st">Dry white</td><td class="or">Kakhuri Mtsvane · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Mtsvane">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Kakheti White Blend</h4></td><td class="st">Dry white</td><td class="or">Native white varieties · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Kakheti%20White%20Blend">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Saperavi</h4></td><td class="st">Dry red</td><td class="or">Saperavi · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Saperavi">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Mukuzani</h4></td><td class="st">Dry red <i>PDO</i></td><td class="or">Saperavi · Mukuzani</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Mukuzani">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Saperavi Premium</h4></td><td class="st">Dry red</td><td class="or">Saperavi · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Saperavi%20Premium">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white sweet"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Alazani Valley White</h4></td><td class="st">Semi-sweet white</td><td class="or">Alazani Valley</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Alazani%20Valley%20White">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red sweet"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Alazani Valley Red</h4></td><td class="st">Semi-sweet red</td><td class="or">Alazani Valley</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Alazani%20Valley%20Red">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Pirosmani White</h4></td><td class="st">Semi-dry white</td><td class="or">Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Pirosmani%20White">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Pirosmani Red</h4></td><td class="st">Semi-dry red</td><td class="or">Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Pirosmani%20Red">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red sweet"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Kindzmarauli</h4></td><td class="st">Naturally semi-sweet red <i>PDO</i></td><td class="or">Saperavi · Kindzmarauli</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Kindzmarauli">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white qvevri"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Rkatsiteli Qvevri</h4></td><td class="st">Dry white <i>Qvevri</i></td><td class="or">Rkatsiteli · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Rkatsiteli%20Qvevri">Request <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red qvevri"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>Saperavi Qvevri</h4></td><td class="st">Dry red <i>Qvevri</i></td><td class="or">Saperavi · Kakheti</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=Request%3A%20Saperavi%20Qvevri">Request <span aria-hidden="true">→</span></a></td></tr></tbody></table><button type="button" class="showall" id="showall">Show all 15 wines <span aria-hidden="true">↓</span></button></div>
 <p class="empty" hidden>No wines in this category.</p>
 <p class="note">Alcohol 11–13.5% depending on the wine; exact values are given in the quotation. PDO: protected designation of origin.</p>
 </div>
@@ -372,9 +314,12 @@ const cards=[...document.querySelectorAll('.wine')];
 const set=f=>{
   btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
   cards.forEach(c=>c.hidden=!(f==='all'||c.dataset.cat.split(' ').includes(f)));
-  document.querySelectorAll('[data-g]').forEach(g=>{g.nextElementSibling.hidden=[...g.children].some(c=>!c.hidden)});
+  document.querySelectorAll('[data-g]').forEach(g=>{g.nextElementSibling.hidden=[...g.querySelectorAll('.wine')].some(c=>!c.hidden)});
+  const ct=document.querySelector('.ctab');if(ct&&f!=='all')ct.classList.remove('clip');
 };
 btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.f)));
+const sa=document.getElementById('showall');if(sa)sa.addEventListener('click',()=>sa.parentElement.classList.remove('clip'));
+if(!slow&&matchMedia('(min-width: 761px)').matches){document.querySelectorAll('video[data-src]').forEach(v=>{const go=()=>{if(v.src)return;v.src=v.dataset.src;v.play().catch(()=>{})};if(v.id==='hv')go();else new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect()}},{rootMargin:'200px'}).observe(v)})}
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);if(d.showModal)d.showModal();else d.setAttribute('open','')}));
 document.querySelectorAll('dialog.pd').forEach(d=>{d.addEventListener('click',e=>{if(e.target===d)d.close()});d.querySelector('[data-close]').addEventListener('click',()=>d.close())});
 addEventListener('claude:export',e=>e.detail.setRows('#list',cards.map(c=>({
