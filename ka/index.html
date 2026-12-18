@@ -317,6 +317,7 @@ const set=f=>{
   const ct=document.querySelector('.ctab');if(ct&&f!=='all')ct.classList.remove('clip');
 };
 btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.f)));
+document.querySelectorAll('video[autoplay]').forEach(v=>{v.muted=true;const pl=()=>v.play().catch(()=>{});if(v.readyState>2)pl();else v.addEventListener('canplay',pl,{once:true})});
 const sa=document.getElementById('showall');if(sa)sa.addEventListener('click',()=>sa.parentElement.classList.remove('clip'));
 if(!slow&&matchMedia('(min-width: 761px)').matches){document.querySelectorAll('video[data-src]').forEach(v=>{const go=()=>{if(v.src)return;v.src=v.dataset.src;v.play().catch(()=>{})};if(v.id==='hv')go();else new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect()}},{rootMargin:'200px'}).observe(v)})}
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);if(d.showModal)d.showModal();else d.setAttribute('open','')}));
