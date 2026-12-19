@@ -27,9 +27,10 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;text-wrap:pretty}.nw{white-space:nowrap}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0}
 h2{font-size:clamp(32px,4.4vw,48px)}p{margin:0}a{color:inherit}
+h1,h2,h3,h4,.wgrid b,.steps b,.who b{text-wrap:balance}p{text-wrap:pretty}
 .band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
 .dark{background:var(--g);color:#f4eedf}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;font-size:15px}
@@ -44,40 +45,46 @@ h2{font-size:clamp(32px,4.4vw,48px)}p{margin:0}a{color:inherit}
 
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--g);color:#f4eedf;border-bottom:1px solid #ffffff14}
-header .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
-.brand{display:flex;align-items:center;gap:12px;color:var(--gold);text-decoration:none;margin-right:auto}
+header .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:calc(1240px + 2 * max(5vw,16px))}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold);text-decoration:none;margin-right:auto;min-height:44px}
 .brand svg{width:42px;height:31px}.brand b{font:500 19px/1 Georgia,serif;letter-spacing:2px;display:block;white-space:nowrap}.brand small{display:block;font-size:9px;letter-spacing:1.4px;margin-top:4px;color:#d9c79a}
 header nav{display:flex;gap:22px;font-size:15px}header nav a{text-decoration:none;color:#e7e0cf}header nav a:hover{color:var(--gold)}
 .langs{display:flex;gap:2px;flex:none}.langs a{white-space:nowrap}.langs a{text-decoration:none;font-size:13px;padding:8px 8px;border-radius:4px;color:#cfd8d2;min-width:36px;text-align:center}.langs a[aria-current]{background:#ffffff1a;color:var(--gold)}
 header .btn{min-height:40px;padding:0 16px}
 header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrink:0}.brand{flex-shrink:1;min-width:0}
 @media(max-width:1320px){.brand small{display:none}header nav{gap:16px}header .in{gap:14px}}
-@media(max-width:1020px){header nav{display:none}}@media(max-width:1140px){header nav:lang(ka){display:none}}@media(max-width:600px){header .btn{display:none}.brand small{display:none}.brand b{font-size:16px;letter-spacing:1px}.brand svg{width:34px;height:25px}header .in{gap:10px}.langs a{min-width:0;padding:8px 6px}}
+@media(max-width:1100px){header nav{display:none}}@media(max-width:1240px){header nav:lang(ka){display:none}}@media(max-width:600px){header .btn{display:none}.brand small{display:none}.brand b{font-size:16px;letter-spacing:1px}.brand svg{width:34px;height:25px}header .in{gap:6px;padding-right:10px}.langs a{min-width:0;padding:8px 6px}}
+@media(max-width:374px){.brand b{font-size:14px;letter-spacing:.5px}.brand{gap:8px}.brand svg{width:28px;height:21px}.langs a{padding:8px 4px;font-size:12px}header .in{padding-right:6px}.mn summary{width:40px}}
+.mn{display:none}@media(max-width:1240px){.mn:lang(ka){display:block}}
+@media(max-width:1100px){.mn{display:block}.mn summary{list-style:none;width:44px;height:44px;display:grid;place-items:center;border-radius:6px;cursor:pointer;color:#f4eedf}.mn summary::-webkit-details-marker{display:none}.mn summary:hover,.mn[open] summary{background:#ffffff14}.mn summary svg{width:22px;height:22px}.mn .x2{display:none}.mn[open] .x1{display:none}.mn[open] .x2{display:block}
+.mnp{position:absolute;left:0;right:0;top:100%;background:var(--g);border-bottom:1px solid #ffffff24;box-shadow:0 18px 30px #0006;padding:8px max(5vw,16px) 20px}.mnp a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid #ffffff14;color:#f4eedf;text-decoration:none;font:600 20px var(--serif)}.mnp a:hover{color:var(--gold)}.mnp .btn{display:flex;justify-content:center;margin-top:18px;border:0;font:600 15px var(--sans);color:#14231c}}
 </style>
 <header><div class="in">
 <a class="brand" href="../zh/"><svg viewBox="0 0 60 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M1 4h12l17 35L47 4h12L39 39 22 4h16L21 39Z"/></svg><span><b>VVV GROUP</b><small>INTERNATIONAL TRADE &amp; EXPORT</small></span></a>
-<nav aria-label="Main"><a href="#wines">葡萄酒</a><a href="#how">合作流程</a><a href="#about">关于我们</a><a href="#contact">联系我们</a></nav>
+<nav aria-label="Main"><a href="#wines">葡萄酒</a><a href="#how">合作流程</a><a href="#about">关于我们</a><a href="#contact">联系我们</a><a href="../blog/" hreflang="en">博客</a></nav>
 <div class="langs"><a href="../" hreflang="en" lang="en">EN</a><a href="../ru/" hreflang="ru" lang="ru">RU</a><a href="../zh/" aria-current="page" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ka/" hreflang="ka" lang="ka">ქარ</a></div>
 <a class="btn p" href="mailto:info@vvvgroup.ge?subject=%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E8%91%A1%E8%90%84%E9%85%92%E8%AF%A2%E4%BB%B7">索取样品</a>
+<details class="mn"><summary aria-label="Menu"><svg class="x1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></summary><div class="mnp"><a href="#wines">葡萄酒</a><a href="#how">合作流程</a><a href="#about">关于我们</a><a href="#contact">联系我们</a><a href="../blog/" hreflang="en">博客</a><a class="btn p" href="mailto:info@vvvgroup.ge?subject=%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E8%91%A1%E8%90%84%E9%85%92%E8%AF%A2%E4%BB%B7">索取样品</a></div></details>
 </div></header>
 
 <style>
 .hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:#0c2922;padding:0 max(5vw,16px)}
 .hero video,.hero .hp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,41,34,.94) 0%,rgba(12,41,34,.78) 45%,rgba(12,41,34,.25) 100%),linear-gradient(0deg,rgba(12,41,34,.9) 0%,rgba(12,41,34,0) 45%)}
+@media(min-width:761px) and (max-width:1100px){.hero:after{background:linear-gradient(90deg,rgba(12,41,34,.93) 0%,rgba(12,41,34,.84) 60%,rgba(12,41,34,.6) 100%),linear-gradient(0deg,rgba(12,41,34,.9) 0%,rgba(12,41,34,0) 45%)}}
 .hero .in{position:relative;z-index:1;width:100%;padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(36px,5vw,64px)}
 .hero .tx{max-width:680px}
 .hero .k{color:var(--gold);font-size:15px;letter-spacing:.04em}
 .hero h1{font-size:clamp(38px,5.4vw,70px);line-height:1.06;margin:14px 0 20px;color:#fbf6e8}
 .hero .lead{color:#dbe3dc;font-size:clamp(17px,1.6vw,20px)}
 .hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
-.stats{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid #ffffff2e;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:900px}
-.stats b{display:block;font:600 34px/1 var(--serif);color:var(--gold)}.stats span{font-size:14px;color:#c4cfc8}
-@media(max-width:760px){.hero{min-height:0}.hero:after{background:linear-gradient(0deg,rgba(12,41,34,.97) 0%,rgba(12,41,34,.88) 60%,rgba(12,41,34,.55) 100%)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid #ffffff2e;display:grid;grid-template-columns:repeat(3,minmax(0,250px));gap:16px 32px}
+.stats b{display:block;font:600 34px/1 var(--serif);color:var(--gold)}.stats span{display:block;margin-top:6px;font-size:14px;line-height:1.4;color:#c4cfc8}
+@media(max-width:760px){.hero{min-height:0}.hero:after{background:linear-gradient(0deg,rgba(12,41,34,.97) 0%,rgba(12,41,34,.88) 60%,rgba(12,41,34,.55) 100%)}.hero h1{font-size:clamp(31px,9.4vw,40px)}.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats b{font-size:28px}.stats span{font-size:13px;line-height:1.4;display:block;margin-top:4px}}
 </style>
 <section class="dark hero"><img class="hp" src="../assets/hero-poster.jpg" alt="" aria-hidden="true"><video id="hv" autoplay muted loop playsinline preload="auto" poster="../assets/hero-poster.jpg" aria-label="格鲁吉亚葡萄园"><source src="../assets/hero.mp4" type="video/mp4"></video><div class="in"><div class="tx">
-<p class="k">格鲁吉亚葡萄酒供应商 · 第比利斯</p>
-<h1>为进口商与经销商供应格鲁吉亚葡萄酒</h1>
+<p class="k">格鲁吉亚葡萄酒供应商 · 第比利斯</p>
+<h1>为进口商与经销商<wbr>供应格鲁吉亚葡萄酒</h1>
 <p class="lead">来自卡赫季与拉恰的25款葡萄酒：经典酒款、天然半甜红、陶罐酒与琥珀酒，另有恰恰、茶叶和榛子。可提供试饮样品，并按您的市场单独报价。</p>
 <div class="acts"><a class="btn p" href="#wines">查看酒款 <span aria-hidden="true">↓</span></a><a class="btn o" href="../files/VVV-Group-Wine-Portfolio-CN.pdf">下载产品手册（PDF）</a></div>
 </div>
@@ -89,21 +96,23 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 .whead .lead{margin-top:14px}
 .filt{display:flex;flex-wrap:wrap;gap:8px}
 .filt button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px var(--sans);cursor:pointer}
-.filt button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#f4eedf}
+@media(max-width:600px){.filt{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1 * max(5vw,16px));padding:2px max(5vw,16px) 6px;scrollbar-width:none}.filt::-webkit-scrollbar{display:none}.filt button{flex:none}}
+.filt button[aria-pressed=true]{background:light-dark(var(--g),var(--gold));border-color:light-dark(var(--g),var(--gold));color:light-dark(#f4eedf,#14231c)}.filt button:hover{border-color:var(--acc)}
 .coll{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:40px 0 16px;padding-top:20px;border-top:1px solid var(--line)}
 .coll h3{font-size:clamp(24px,2.6vw,30px)}.coll span{color:var(--mut)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
 .wine{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 18px 16px}
 .wine.sig{padding:20px}
+@media(min-width:1280px){.grid:has(.sig){grid-template-columns:repeat(5,minmax(0,1fr))}.wine.sig{flex-direction:column;gap:14px;padding:22px 20px 18px}.wine.sig .btl{width:20px;height:54px}}
 .wine[hidden]{display:none}
 .btl{flex:none;width:22px;height:60px}.btl path:first-child{fill:var(--c)}.btl .lb{fill:#f6efdc;opacity:.9}.btl .hl{fill:none;stroke:#fff;stroke-width:1.2;opacity:.45}
-.btl.red{--c:#6e1c2c}.btl.white{--c:#cdb565}.btl.amber{--c:#c47a2c}
+.btl.red{--c:light-dark(#6e1c2c,#a8344d)}.btl.white{--c:#cdb565}.btl.amber{--c:#c47a2c}
 .wb{display:flex;flex-direction:column;gap:4px;flex:1}
 .wine h4{font-size:20px}.lat{display:block;font:500 13px var(--sans);color:var(--mut);margin-top:3px}
-.st{font-weight:600;font-size:14px;color:var(--acc)}.or{font-size:14px;color:var(--mut)}
+.st{font-weight:600;font-size:14px;color:var(--acc)}.or{font-size:14px;color:var(--mut)}.or:lang(zh),.st:lang(zh){word-break:keep-all}
 .chips{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}.chips li{font-size:13px;padding:2px 9px;border-radius:12px;background:light-dark(#efe7d2,#1b3a2f)}
 .nt{font-size:15px;margin-top:6px}
-.ask{margin-top:auto;padding-top:10px;font-weight:600;font-size:14px;color:var(--acc);text-decoration:none;align-self:flex-start;min-height:32px;display:inline-flex;align-items:end}.ask:hover{text-decoration:underline}
+.ask{margin-top:auto;padding-top:10px;font-weight:600;font-size:14px;color:var(--acc);text-decoration:none;align-self:flex-start;min-height:32px;display:inline-flex;align-items:end;gap:6px}.ask:hover{text-decoration:underline}
 .note{font-size:14px;color:var(--mut);margin-top:14px}
 .ctab tr.wine{display:table-row;background:none;border:0;border-radius:0;padding:0}
 .ctab tr.wine:hover td{background:light-dark(#faf5e8,#163328)}
@@ -111,36 +120,37 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 .ctab th{text-align:left;font:600 13px var(--sans);color:var(--mut);text-transform:uppercase;letter-spacing:.05em;padding:12px 16px;border-bottom:1px solid var(--line)}
 .ctab td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
 .ctab tr:last-child td{border-bottom:0}
-.ctab .tn{white-space:nowrap}.ctab .tn .btl{width:14px;height:38px;display:inline-block;vertical-align:middle;margin-right:12px}.ctab h4{font-size:18px;display:inline;vertical-align:middle;white-space:normal}.ctab .tnote{white-space:normal;margin:6px 0 0 26px;color:var(--mut);font-size:14px;line-height:1.45;max-width:360px}
-.hero h1:lang(ka){font-size:clamp(30px,3.9vw,52px);line-height:1.2}
+.ctab .tnw{display:grid;grid-template-columns:14px minmax(0,1fr);column-gap:12px;align-items:center}.ctab .tn .btl{width:14px;height:38px;grid-row:1}.ctab h4{font-size:18px;grid-column:2;grid-row:1}.ctab .tnote{grid-column:2;margin:6px 0 0;color:var(--mut);font-size:14px;line-height:1.45;max-width:360px}
+.hero h1:lang(ka){font-size:clamp(21px,calc((100vw - 2 * max(5vw,16px)) / 13.6),46px);line-height:1.22;overflow-wrap:break-word}h2:lang(ka){font-size:clamp(24px,3.6vw,40px);line-height:1.2}.hero h1:lang(zh){word-break:keep-all;line-height:1.18}
 .ctab .st i{font-style:normal;font-weight:500;font-size:12px;padding:1px 8px;border-radius:10px;background:light-dark(#efe7d2,#1b3a2f);color:var(--ink);margin-left:6px;white-space:nowrap}
-.ctab .ta{text-align:right;white-space:nowrap}.ctab .ask{margin:0;padding:0;min-height:0}
+.ctab .ta{text-align:right;white-space:nowrap}.ctab .ask{margin:-12px 0;padding:12px 0;min-height:0;align-items:center}
 .ctab tr[hidden]{display:none}
 .ctab.clip tr.more{display:none}
-.showall{display:none;margin:14px auto 0;min-height:44px;padding:0 22px;border-radius:22px;border:1px solid var(--g);background:transparent;color:var(--g);font:600 15px var(--sans);cursor:pointer}
+.showall{display:none;margin:28px auto 0;min-height:44px;padding:0 22px;border-radius:22px;border:1px solid light-dark(var(--g),var(--gold));background:transparent;color:light-dark(var(--g),var(--gold));font:600 15px var(--sans);cursor:pointer}.showall:hover{background:light-dark(#0c29220d,#e3c27e14)}
 .ctab.clip .showall{display:block}
-@media(max-width:760px){.ctab thead{display:none}.ctab table,.ctab tbody{display:block;border:0;background:none}.ctab tr.wine,.ctab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:8px}.ctab.clip tr.more{display:none}.ctab tr[hidden]{display:none}.ctab td{border:0;padding:0}.ctab .tn{grid-column:1}.ctab .ta{grid-column:2;grid-row:1;align-self:center}.ctab .st,.ctab .or{grid-column:1/-1;padding-left:26px;font-size:14px}}
+@media(max-width:960px){.ctab thead{display:none}.ctab table,.ctab tbody{display:block;border:0;background:none}.ctab tr.wine,.ctab tr{display:grid;grid-template-columns:14px minmax(0,1fr) auto;column-gap:14px;row-gap:3px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:8px}.ctab.clip tr.more{display:none}.ctab tr[hidden]{display:none}.ctab td{border:0;padding:0}.ctab .tn,.ctab .tnw{display:contents}.ctab .tn .btl{grid-column:1;grid-row:1/span 3;margin:0}.ctab h4{grid-column:2;grid-row:1;display:block;align-self:center}.ctab .ta{grid-column:3;grid-row:1;align-self:center}.ctab .st{grid-column:2/-1;grid-row:2;font-size:14px}.ctab .or{grid-column:2/-1;grid-row:3;font-size:14px}.ctab .tnote{grid-column:2/-1;grid-row:4;margin:6px 0 0;max-width:none}}
 .empty{color:var(--mut);padding:10px 0}
 </style>
 <style>
 .why{background:var(--card);border-bottom:1px solid var(--line)}
 .wgrid{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
 .wgrid li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 16px;align-items:start;align-content:start}
-.wgrid svg{width:44px;height:44px;grid-row:1/3;padding:8px;border-radius:50%;background:var(--g);stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wgrid svg{width:44px;height:44px;grid-row:1/3;padding:8px;border-radius:50%;background:light-dark(var(--g),#e3c27e24);box-shadow:inset 0 0 0 1px light-dark(transparent,#e3c27e59);stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .wgrid b{font:600 19px/1.25 var(--serif);padding-top:2px}.wgrid p{color:var(--mut);font-size:15px;margin:0}
 .who{margin-top:36px;padding:20px 24px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;background:var(--bg)}
 .press{margin-top:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding-top:18px;border-top:1px solid var(--line)}
 .press small{font:600 12px var(--sans);letter-spacing:2px;text-transform:uppercase;color:var(--mut)}
-.press a{color:inherit;text-decoration:none}.press a b{font:600 italic 20px var(--serif);color:var(--g)}.press a span{color:var(--mut);font-size:15px}.press a:hover span{text-decoration:underline}
-.who div{flex:1 1 320px}.who b{font:600 20px var(--serif);display:block}.who p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.press a{color:inherit;text-decoration:none}.press a b{font:600 italic 20px var(--serif);color:var(--ink)}.press a span{color:var(--mut);font-size:15px}.press a:hover span{text-decoration:underline}
+.who>div:first-child{flex:1 1 340px}.who b{font:600 20px var(--serif);display:block}.who p{margin:4px 0 0;color:var(--mut);font-size:15px}.bts{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:600px){.who{padding:20px}.bts,.cacts{display:grid!important;grid-template-columns:minmax(0,1fr);width:100%}.bts .btn,.cacts .btn{justify-content:center}}
 @media(max-width:900px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.wgrid{grid-template-columns:minmax(0,1fr);gap:22px}}
 </style>
 <section class="band why" id="why"><div class="in">
 <h2>为什么选择 VVV Group</h2><p class="lead" style="margin-top:12px">在格鲁吉亚只需一个合作伙伴，无需逐一与酒庄谈判。</p>
 <ul class="wgrid"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 27V17c0-2 2-3 2-5V7h2v5c0 2 2 3 2 5v10zM14 27V15c0-2 2-3 2-5V5h2v5c0 2 2 3 2 5v12zM21 27V17c0-2 2-3 2-5V7h2v5c0 2 2 3 2 5v10z"/></svg><b>多家酒庄，一次发货</b><p>卡赫季与拉恰不同酒庄的葡萄酒可合并为一个订单，支持混装托盘。</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 5h9l5 5v17H10z"/><path d="M19 5v5h5M13 15h8M13 19h8M13 23h5"/></svg><b>一份合同，一张发票</b><p>您只需与一家公司合作，而不必分别对接每家酒庄。</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l10 4v7c0 6-4.5 10.5-10 13C10.5 25.5 6 21 6 15V8z"/><path d="M12 16l3 3 6-6"/></svg><b>市场独家代理</b><p>可为您保留所在国家或销售渠道的独家权。</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 4h10l-1 9a4 4 0 0 1-8 0zM16 17v8M11 28h10"/></svg><b>先选酒，先试样</b><p>根据您的渠道、价位和客户推荐酒款；决定前可先获得最多10瓶的试饮套装。</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20h18l4-6H10l-2-4H4zM6 24c2 2 4 2 6 0s4-2 6 0 4 2 6 0 4-2 4-2"/></svg><b>物流与单证由我们负责</b><p>出口单证、与酒庄协调，以及公路、海运、铁路或空运交付。</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="13" r="8"/><path d="M12 13l3 3 5-5M11 20l-2 8 7-3 7 3-2-8"/></svg><b>国家质量认证</b><p>每批出口葡萄酒均经实验室检测，并获格鲁吉亚国家葡萄酒局认证。</p></li></ul>
-<div class="who"><div><b>您的联系人：Vladislav Titov，创始人</b><p>可使用英语、俄语和中文沟通，支持邮件、微信、WhatsApp和Telegram。</p></div><a class="btn p" href="mailto:info@vvvgroup.ge?subject=%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E8%91%A1%E8%90%84%E9%85%92%E8%AF%A2%E4%BB%B7">联系 Vladislav <span aria-hidden="true">→</span></a><a class="btn wa" href="https://wa.me/995579236479"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>WhatsApp</a><a class="btn tg" href="https://t.me/VVV_GROUP_GE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg>Telegram</a></div>
-<div class="press"><small>媒体报道</small><a href="https://wineindustryadvisor.com/2026/12/18/tbilisi-exporter-vvv-group-opens-georgian-wine-supply-to-importers-in-asia-and-beyond/" target="_blank" rel="noopener"><b>Wine Industry Advisor</b> <span>· 第比利斯出口商 VVV Group 向进口商开放格鲁吉亚葡萄酒供应，2026年12月 →</span></a></div>
+<div class="who"><div><b>您的联系人：Vladislav&nbsp;Titov，创始人</b><p>可使用英语、俄语和中文沟通，支持邮件、微信、WhatsApp和Telegram。</p></div><div class="bts"><a class="btn p" href="mailto:info@vvvgroup.ge?subject=%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E8%91%A1%E8%90%84%E9%85%92%E8%AF%A2%E4%BB%B7">联系 Vladislav <span aria-hidden="true">→</span></a><a class="btn wa" href="https://wa.me/995579236479"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>WhatsApp</a><a class="btn tg" href="https://t.me/VVV_GROUP_GE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg>Telegram</a></div></div>
+<div class="press"><small>媒体报道</small><a href="https://wineindustryadvisor.com/2026/12/18/tbilisi-exporter-vvv-group-opens-georgian-wine-supply-to-importers-in-asia-and-beyond/" target="_blank" rel="noopener"><b>Wine Industry Advisor</b> <span>· 第比利斯出口商 VVV Group 向进口商开放格鲁吉亚葡萄酒供应，2026年12月&nbsp;→</span></a></div>
 </div></section>
 
 <section class="band" id="wines"><div class="in">
@@ -150,58 +160,58 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 <div class="coll"><h3>臻选系列</h3><span>小批量酿造，个性鲜明</span></div>
 <div class="grid" data-g><article class="wine sig" data-cat="red qvevri">
 <svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>萨别拉维 陶罐<span class="lat">Saperavi Qvevri</span></h4>
-<p class="st">干红 · 13%</p>
-<p class="or">萨别拉维 · 穆库扎尼</p><ul class="chips"><li>陶罐酿造</li></ul>
+<p class="st">干红&nbsp;·&nbsp;13%</p>
+<p class="or">萨别拉维 · 穆库扎尼</p><ul class="chips"><li>陶罐酿造</li></ul>
 <p class="nt">全程在陶罐中发酵与陈酿。黑色浆果与酸樱桃香气，单宁坚实而柔顺，余味悠长。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi%20Qvevri%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="red">
 <svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>萨别拉维 经典<span class="lat">Saperavi Classic</span></h4>
-<p class="st">干红 · 13%</p>
-<p class="or">萨别拉维 · 卡赫季</p>
+<p class="st">干红&nbsp;·&nbsp;13%</p>
+<p class="or">萨别拉维 · 卡赫季</p>
 <p class="nt">现代风格的萨别拉维：黑莓与樱桃果香，单宁柔和，易于佐餐。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi%20Classic%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="red">
 <svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>穆库扎尼<span class="lat">Mukuzani</span></h4>
-<p class="st">干红 · 12.5%</p>
-<p class="or">萨别拉维 · 穆库扎尼</p><ul class="chips"><li>原产地保护</li><li>法国橡木桶</li></ul>
+<p class="st">干红&nbsp;·&nbsp;12.5%</p>
+<p class="or">萨别拉维 · 穆库扎尼</p><ul class="chips"><li>原产地保护</li><li>法国橡木桶</li></ul>
 <p class="nt">法国橡木桶陈酿，结构饱满。深色果香与香料气息，具备良好陈年潜力。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Mukuzani%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="red sweet">
 <svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>赫万奇卡拉<span class="lat">Khvanchkara</span></h4>
-<p class="st">天然半甜红 · 12.5%</p>
-<p class="or">亚历山德罗乌利, 穆朱雷图利 · 拉恰·赫万奇卡拉</p>
+<p class="st">天然半甜红&nbsp;·&nbsp;12.5%</p>
+<p class="or">亚历山德罗乌利、穆朱雷图利 · 赫万奇卡拉，拉恰</p>
 <p class="nt">格鲁吉亚最负盛名的半甜红葡萄酒：覆盆子与红色浆果香，丝滑清新。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Khvanchkara%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="red sweet">
 <svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>金兹玛拉乌利<span class="lat">Kindzmarauli</span></h4>
-<p class="st">天然半甜红 · 12.5%</p>
-<p class="or">萨别拉维 · 金兹玛拉乌利</p><ul class="chips"><li>原产地保护</li></ul>
+<p class="st">天然半甜红&nbsp;·&nbsp;12.5%</p>
+<p class="or">萨别拉维 · 金兹玛拉乌利</p><ul class="chips"><li>原产地保护</li></ul>
 <p class="nt">成熟黑樱桃与浆果风味，天然甜度与酸度平衡和谐。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kindzmarauli%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="white qvevri">
 <svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>白羽<span class="lat">Rkatsiteli</span></h4>
-<p class="st">干白 · 12%</p>
-<p class="or">白羽 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
+<p class="st">干白&nbsp;·&nbsp;12%</p>
+<p class="or">白羽 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
 <p class="nt">清爽百搭：青苹果、柑橘与白花香气，余味清新。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Rkatsiteli%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="white">
 <svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>津南达利<span class="lat">Tsinandali</span></h4>
-<p class="st">干白 · 12.5%</p>
-<p class="or">白羽, 姆茨瓦内 · 津南达利</p><ul class="chips"><li>原产地保护</li></ul>
+<p class="st">干白&nbsp;·&nbsp;12.5%</p>
+<p class="or">白羽、姆茨瓦内 · 津南达利</p><ul class="chips"><li>原产地保护</li></ul>
 <p class="nt">优雅的格鲁吉亚经典白葡萄酒：柑橘与苹果香，酒体轻盈，余味干净。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Tsinandali%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="white qvevri">
 <svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>希赫维<span class="lat">Khikhvi</span></h4>
-<p class="st">干白 · 13.5%</p>
-<p class="or">希赫维 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
+<p class="st">干白&nbsp;·&nbsp;13.5%</p>
+<p class="or">希赫维 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
 <p class="nt">稀有本土品种，香气丰富：桃子与黄色水果，口感饱满。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Khikhvi%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="white qvevri">
 <svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>基西<span class="lat">Kisi</span></h4>
-<p class="st">干白 · 13%</p>
-<p class="or">基西 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
+<p class="st">干白&nbsp;·&nbsp;13%</p>
+<p class="or">基西 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
 <p class="nt">卡赫季稀有品种：黄色水果、柑橘与花香，柔和协调。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kisi%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="amber qvevri">
 <svg class="btl amber" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>卡胡里·姆茨维瓦尼<span class="lat">Kakhuri Mtsvivani</span></h4>
-<p class="st">干型琥珀酒 · 13%</p>
-<p class="or">卡胡里·姆茨瓦内 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
+<p class="st">干型琥珀酒&nbsp;·&nbsp;13%</p>
+<p class="or">卡胡里·姆茨瓦内 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
 <p class="nt">臻选系列旗舰酒款：白葡萄带皮在陶罐中发酵。杏干、蜂蜜与香料气息，单宁坚实，余味层次丰富。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kakhuri%20Mtsvivani%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article></div>
 <p class="empty" hidden>该类别暂无酒款。</p>
 <div class="coll"><h3>基础系列</h3><span>经典、半甜与陶罐酒款</span></div>
-<div class="ctab clip" data-g><table><thead><tr><th>酒款</th><th>类型</th><th>葡萄品种 · 产地</th><th></th></tr></thead><tbody><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>白羽<span class="lat">Rkatsiteli</span></h4><p class="tnote">青苹果、榅桲与柑橘香气，清爽活泼。</p></td><td class="st">干白</td><td class="or">白羽 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Rkatsiteli">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>津南达利<span class="lat">Tsinandali</span></h4><p class="tnote">梨子、白花与柑橘，优雅轻盈。</p></td><td class="st">干白 <i>原产地保护</i></td><td class="or">白羽, 姆茨瓦内 · 津南达利</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Tsinandali">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>希赫维<span class="lat">Khikhvi</span></h4><p class="tnote">桃子、杏子与蜂蜜气息，饱满芬芳。</p></td><td class="st">干白</td><td class="or">希赫维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Khikhvi">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>姆茨瓦内<span class="lat">Mtsvane</span></h4><p class="tnote">柑橘、青草与矿物感，清新明快。</p></td><td class="st">干白</td><td class="or">卡胡里·姆茨瓦内 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Mtsvane">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>卡赫季白葡萄混酿<span class="lat">Kakheti White Blend</span></h4><p class="tnote">果园水果与柑橘，适合日常饮用。</p></td><td class="st">干白</td><td class="or">本土白葡萄品种 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kakheti%20White%20Blend">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>萨别拉维<span class="lat">Saperavi</span></h4><p class="tnote">黑莓、樱桃与李子，色泽深邃，单宁柔顺。</p></td><td class="st">干红</td><td class="or">萨别拉维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>穆库扎尼<span class="lat">Mukuzani</span></h4><p class="tnote">深色果实、香料与橡木，结构扎实，耐陈年。</p></td><td class="st">干红 <i>原产地保护</i></td><td class="or">萨别拉维 · 穆库扎尼</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Mukuzani">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>萨别拉维 珍选<span class="lat">Saperavi Premium</span></h4><p class="tnote">成熟黑色果实与香料，酒体更饱满，余味更长。</p></td><td class="st">干红</td><td class="or">萨别拉维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi%20Premium">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white sweet"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>阿拉扎尼河谷 白<span class="lat">Alazani Valley White</span></h4><p class="tnote">蜂蜜、熟梨与黄色水果，柔和甜美。</p></td><td class="st">半甜白</td><td class="or">阿拉扎尼河谷</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Alazani%20Valley%20White">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red sweet"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>阿拉扎尼河谷 红<span class="lat">Alazani Valley Red</span></h4><p class="tnote">樱桃、覆盆子与李子酱，柔和甘甜。</p></td><td class="st">半甜红</td><td class="or">阿拉扎尼河谷</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Alazani%20Valley%20Red">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>皮罗斯马尼 白<span class="lat">Pirosmani White</span></h4><p class="tnote">苹果、柑橘与淡淡蜂蜜，微甜。</p></td><td class="st">半干白</td><td class="or">卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Pirosmani%20White">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>皮罗斯马尼 红<span class="lat">Pirosmani Red</span></h4><p class="tnote">红色浆果与樱桃，圆润中等酒体，略带甜感。</p></td><td class="st">半干红</td><td class="or">卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Pirosmani%20Red">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red sweet"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>金兹玛拉乌利<span class="lat">Kindzmarauli</span></h4><p class="tnote">黑樱桃与黑莓，天然半甜，口感丝滑，酸度清爽。</p></td><td class="st">天然半甜红 <i>原产地保护</i></td><td class="or">萨别拉维 · 金兹玛拉乌利</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kindzmarauli">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white qvevri"><td class="tn"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>白羽 陶罐<span class="lat">Rkatsiteli Qvevri</span></h4><p class="tnote">琥珀色泽，杏干、核桃与茶香，带皮发酵带来紧实口感。</p></td><td class="st">干白 <i>陶罐酿造</i></td><td class="or">白羽 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Rkatsiteli%20Qvevri">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red qvevri"><td class="tn"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>萨别拉维 陶罐<span class="lat">Saperavi Qvevri</span></h4><p class="tnote">深色果实与陶土带来的泥土气息，单宁紧实，余味悠长。</p></td><td class="st">干红 <i>陶罐酿造</i></td><td class="or">萨别拉维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi%20Qvevri">询价 <span aria-hidden="true">→</span></a></td></tr></tbody></table><button type="button" class="showall" id="showall">查看全部15款 <span aria-hidden="true">↓</span></button></div>
+<div class="ctab clip" data-g><table><thead><tr><th>酒款</th><th>类型</th><th>葡萄品种 · 产地</th><th></th></tr></thead><tbody><tr class="wine" data-cat="white"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>白羽<span class="lat">Rkatsiteli</span></h4><p class="tnote">青苹果、榅桲与柑橘香气，清爽活泼。</p></div></td><td class="st">干白</td><td class="or">白羽 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Rkatsiteli">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>津南达利<span class="lat">Tsinandali</span></h4><p class="tnote">梨子、白花与柑橘，优雅轻盈。</p></div></td><td class="st">干白 <i>原产地保护</i></td><td class="or">白羽、姆茨瓦内 · 津南达利</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Tsinandali">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>希赫维<span class="lat">Khikhvi</span></h4><p class="tnote">桃子、杏子与蜂蜜气息，饱满芬芳。</p></div></td><td class="st">干白</td><td class="or">希赫维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Khikhvi">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>姆茨瓦内<span class="lat">Mtsvane</span></h4><p class="tnote">柑橘、青草与矿物感，清新明快。</p></div></td><td class="st">干白</td><td class="or">卡胡里·姆茨瓦内 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Mtsvane">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="white"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>卡赫季白葡萄混酿<span class="lat">Kakheti White Blend</span></h4><p class="tnote">果园水果与柑橘，适合日常饮用。</p></div></td><td class="st">干白</td><td class="or">本土白葡萄品种 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kakheti%20White%20Blend">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine" data-cat="red"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>萨别拉维<span class="lat">Saperavi</span></h4><p class="tnote">黑莓、樱桃与李子，色泽深邃，单宁柔顺。</p></div></td><td class="st">干红</td><td class="or">萨别拉维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>穆库扎尼<span class="lat">Mukuzani</span></h4><p class="tnote">深色果实、香料与橡木，结构扎实，耐陈年。</p></div></td><td class="st">干红 <i>原产地保护</i></td><td class="or">萨别拉维 · 穆库扎尼</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Mukuzani">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>萨别拉维 珍选<span class="lat">Saperavi Premium</span></h4><p class="tnote">成熟黑色果实与香料，酒体更饱满，余味更长。</p></div></td><td class="st">干红</td><td class="or">萨别拉维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi%20Premium">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white sweet"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>阿拉扎尼河谷 白<span class="lat">Alazani Valley White</span></h4><p class="tnote">蜂蜜、熟梨与黄色水果，柔和甜美。</p></div></td><td class="st">半甜白</td><td class="or">阿拉扎尼河谷</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Alazani%20Valley%20White">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red sweet"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>阿拉扎尼河谷 红<span class="lat">Alazani Valley Red</span></h4><p class="tnote">樱桃、覆盆子与李子酱，柔和甘甜。</p></div></td><td class="st">半甜红</td><td class="or">阿拉扎尼河谷</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Alazani%20Valley%20Red">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>皮罗斯马尼 白<span class="lat">Pirosmani White</span></h4><p class="tnote">苹果、柑橘与淡淡蜂蜜，微甜。</p></div></td><td class="st">半干白</td><td class="or">卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Pirosmani%20White">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>皮罗斯马尼 红<span class="lat">Pirosmani Red</span></h4><p class="tnote">红色浆果与樱桃，圆润中等酒体，略带甜感。</p></div></td><td class="st">半干红</td><td class="or">卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Pirosmani%20Red">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red sweet"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>金兹玛拉乌利<span class="lat">Kindzmarauli</span></h4><p class="tnote">黑樱桃与黑莓，天然半甜，口感丝滑，酸度清爽。</p></div></td><td class="st">天然半甜红 <i>原产地保护</i></td><td class="or">萨别拉维 · 金兹玛拉乌利</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kindzmarauli">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="white qvevri"><td class="tn"><div class="tnw"><svg class="btl white" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>白羽 陶罐<span class="lat">Rkatsiteli Qvevri</span></h4><p class="tnote">琥珀色泽，杏干、核桃与茶香，带皮发酵带来紧实口感。</p></div></td><td class="st">干白 <i>陶罐酿造</i></td><td class="or">白羽 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Rkatsiteli%20Qvevri">询价 <span aria-hidden="true">→</span></a></td></tr><tr class="wine more" data-cat="red qvevri"><td class="tn"><div class="tnw"><svg class="btl red" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><h4>萨别拉维 陶罐<span class="lat">Saperavi Qvevri</span></h4><p class="tnote">深色果实与陶土带来的泥土气息，单宁紧实，余味悠长。</p></div></td><td class="st">干红 <i>陶罐酿造</i></td><td class="or">萨别拉维 · 卡赫季</td><td class="ta"><a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Saperavi%20Qvevri">询价 <span aria-hidden="true">→</span></a></td></tr></tbody></table><button type="button" class="showall" id="showall">查看全部15款 <span aria-hidden="true">↓</span></button></div>
 <p class="empty" hidden>该类别暂无酒款。</p>
 <p class="note">酒精度因酒款不同为11%–13.5%，具体数值以报价单为准。原产地保护：受保护的原产地名称（PDO）。</p>
 </div>
@@ -212,16 +222,16 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 .more .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;align-items:center}
 .more h2{font-size:clamp(28px,3vw,36px)}.more p{color:var(--mut);margin-top:8px}
 .more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.mo{width:100%;height:100%;text-align:left;background:var(--card);border-radius:6px;padding:18px;border:1px solid var(--line);color:var(--ink);font:inherit;cursor:pointer;display:grid;gap:4px;align-content:start}
-.mo:hover{border-color:var(--acc)}.mo svg{width:40px;height:40px;margin-bottom:6px}.mo b{display:block;font:600 21px var(--serif)}.mo span{font-size:14px;color:var(--mut)}.mo em{font-style:normal;font-weight:600;font-size:14px;color:var(--acc);margin-top:8px}
+.mo{width:100%;height:100%;text-align:left;background:var(--card);border-radius:6px;padding:18px;border:1px solid var(--line);color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.mo:hover{border-color:var(--acc)}.mo svg{width:40px;height:40px;margin-bottom:6px}.mo b{display:block;font:600 21px var(--serif)}.mo span{font-size:14px;color:var(--mut)}.mo em{font-style:normal;font-weight:600;font-size:14px;color:var(--acc);margin-top:auto;padding-top:8px}
 .pd{border:0;border-radius:10px;padding:0;max-width:min(560px,calc(100vw - 32px));width:100%;background:var(--card);color:var(--ink)}
 .pd::backdrop{background:#05120ecc}
 .pdi{position:relative;padding:clamp(22px,4vw,36px)}
 .pd .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:none;color:var(--mut);font-size:28px;cursor:pointer;border-radius:22px}.pd .x:hover{background:var(--line)}
 .pic svg{width:52px;height:52px}.pd h3{font-size:clamp(26px,3vw,32px);margin-top:10px}.ps{color:var(--acc);font-weight:600;margin-top:4px}
 .pi{margin:16px 0}.pd dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0 0 16px;padding:16px 0;border-block:1px solid var(--line)}
-.pd dt{color:var(--mut);font-size:14px;padding-top:2px}.pd dd{margin:0}.po{color:var(--mut);margin-bottom:20px}
-@media(max-width:760px){.more .in{grid-template-columns:minmax(0,1fr)}.more ul{grid-template-columns:minmax(0,1fr)}}
+.pd dt{color:var(--mut);font-size:14px;padding-top:2px}.pd dd{margin:0}.po{color:var(--mut);margin-bottom:20px}@media(max-width:600px){.pd .btn{display:flex;justify-content:center}}
+@media(max-width:1100px){.more .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.more ul{grid-template-columns:minmax(0,1fr);gap:10px}.mo{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;row-gap:2px;padding:16px 18px}.mo svg{grid-row:1/4;margin:0;align-self:center}.mo em{margin-top:4px;padding-top:0}}
 </style>
 <section class="band more" style="padding-block:clamp(36px,5vw,56px)"><div class="in">
 <div><h2>更多格鲁吉亚产品</h2><p>可按需供应</p></div>
@@ -252,11 +262,12 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 <style>
 .steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
 .steps li{position:relative;padding:56px 22px 0 0;counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--g);color:var(--gold);display:grid;place-items:center;font:600 18px var(--serif);z-index:1}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:light-dark(var(--g),#1f3a30);color:var(--gold);display:grid;place-items:center;font:600 18px var(--serif);z-index:1;box-shadow:inset 0 0 0 1px light-dark(transparent,#e3c27e59)}
 .steps li::after{content:"";position:absolute;top:20px;left:40px;right:0;height:1px;background:var(--line)}
 .steps li:last-child::after{display:none}
 .steps b{font:600 20px/1.2 var(--serif);display:block;margin-bottom:8px}.steps p{color:var(--mut);font-size:15px}
-@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:22px}.steps li{padding:0 0 0 58px}.steps li::after{display:none}}
+@media(min-width:861px){.steps{grid-template-rows:auto auto}.steps li{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:24px}.steps li{padding:0 0 0 58px}.steps li::before{top:-8px}.steps li::after{display:none}}
 </style>
 <section class="band" id="how"><div class="in">
 <h2>合作流程</h2><p class="lead" style="margin-top:12px">从初次询价到发货</p>
@@ -284,7 +295,7 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 .mk{grid-column:1/-1}.mk h3{font-size:24px;margin-bottom:16px;color:#fbf6e8}
 .mk ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .mk li{border:1px solid #ffffff24;border-radius:6px;padding:16px}.mk li b{display:block;font:600 19px var(--serif);color:var(--gold);margin-bottom:4px}.mk li span{font-size:14px;color:#c4cfc8}
-@media(max-width:860px){.about .in{grid-template-columns:minmax(0,1fr)}.mk ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.about .in{grid-template-columns:minmax(0,1fr)}.mk ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.mk ul{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band dark about" id="about"><video class="abg" autoplay muted loop playsinline preload="metadata" poster="../assets/harvest-poster.jpg" aria-hidden="true"><source src="../assets/harvest.mp4" type="video/mp4"></video><div class="in">
 <div><h2 style="color:#fbf6e8">关于 VVV Group</h2><p class="a1">VVV Group 是一家格鲁吉亚出口贸易公司，致力于连接海外进口商、经销商和零售集团与格鲁吉亚各地酒庄。</p><p class="a2">我们与卡赫季和拉恰产区的合作酒庄直接对接，根据您所在市场的销售渠道、价格定位、消费者口味和采购规模量身定制产品组合。从选酒、样品、单证到出口协调，您在格鲁吉亚只需对接一位联系人。</p></div>
@@ -295,7 +306,8 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 <style>
 .dl .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
 .dl p{color:var(--mut);margin-top:10px;max-width:56ch}.dl .acts{display:flex;flex-wrap:wrap;gap:12px}
-.dl .btn.d{background:var(--g);color:#f4eedf}.dl .btn.d:hover{background:var(--g2)}
+.dl .btn.d{background:light-dark(var(--g),#143b31);color:#f4eedf;border:1px solid light-dark(var(--g),#2c5a4b)}.dl .btn.d:hover{background:light-dark(var(--g2),#1b4a3d)}
+@media(max-width:600px){.dl .acts{display:grid;grid-template-columns:minmax(0,1fr);width:100%}.dl .btn{justify-content:center}}
 </style>
 <section class="band dl" style="padding-block:clamp(36px,5vw,64px)"><div class="in">
 <div><h2 style="font-size:clamp(28px,3vw,36px)">下载产品手册</h2><p>25款酒款、合作流程与联系方式，提供中文、英文与俄文PDF。</p></div>
@@ -306,11 +318,12 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 .contact .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .contact p{color:#cfd8cf;margin:16px 0 24px;max-width:56ch}
 .crows{list-style:none;margin:0 0 26px;padding:0}.crows li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid #ffffff1f;font-size:17px}
-.crows span{color:#a9b8b0;font-size:14px;padding-top:2px}.crows a,.crows b{color:#fbf6e8;font-weight:500;text-decoration:none;overflow-wrap:anywhere}.crows a:hover{color:var(--gold)}
+.crows span{color:#a9b8b0;font-size:14px;padding-top:2px}.crows a,.crows b{color:#fbf6e8;font-weight:500;text-decoration:none;overflow-wrap:anywhere}.crows a{display:block;padding:8px 0;margin:-8px 0}.crows a:hover{color:var(--gold)}
 .cacts{display:flex;flex-wrap:wrap;gap:12px}.btn.wa{background:#25d366;color:#0b2a17}.btn.wa:hover{background:#3ee07a}.btn.wa svg{width:20px;height:20px}.btn.tg{background:#229ed9;color:#fff}.btn.tg:hover{background:#3aaee6}.btn.tg svg{width:20px;height:20px}
 .qr{background:#fff;border-radius:8px;padding:18px;max-width:300px;justify-self:center;text-align:center;color:#15231e}
 .qr img{width:100%;height:auto;display:block}.qr p{color:#15231e;margin:12px 0 0;font-size:15px;font-weight:600}.qr small{color:#55645c;font-size:14px}
-@media(max-width:760px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+.qr{justify-self:end}.cacts{display:grid!important;grid-template-columns:repeat(3,max-content)}
+@media(max-width:1020px){.contact .in{grid-template-columns:minmax(0,1fr)}.qr{justify-self:start;width:100%;max-width:280px}}@media(max-width:600px){.cacts{grid-template-columns:minmax(0,1fr)}.qr{justify-self:center}}
 </style>
 <section class="band dark contact" id="contact"><div class="in">
 <div><h2 style="color:#fbf6e8">联系我们</h2><p>请告知您的国家、销售渠道和感兴趣的酒款，我们将为您准备试饮组合与报价。</p>
@@ -320,9 +333,14 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 </div></section>
 
 <style>
-footer{background:#081c17;color:#9fb0a7;font-size:14px}
-footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:center}
+footer{background:light-dark(#081c17,#050e0b);color:#9fb0a7;font-size:14px;border-top:1px solid light-dark(#ffffff12,#ffffff1f)}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 32px;align-items:center}
+footer .brand small{display:block!important}footer .brand{margin:0}
 footer .langs a{color:#9fb0a7}
+.flinks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 26px;padding:14px 0;border-block:1px solid #ffffff17}
+.flinks a{color:#c4cfc8;text-decoration:none;display:inline-block;padding:8px 0}.flinks a:hover{color:var(--gold)}
+.cp{grid-column:1/-1;font-size:13px;color:#8a9c93}
+@media(max-width:600px){footer .in{grid-template-columns:minmax(0,1fr);gap:18px}.flinks{gap:0 20px}}
 </style>
 <style>
 .fab{display:none}
@@ -330,10 +348,11 @@ footer .langs a{color:#9fb0a7}
 @media(prefers-reduced-motion:reduce){.fab{transition:none}}
 </style>
 <nav class="fab" id="fab" aria-label="Messengers"><a class="w" href="https://wa.me/995579236479"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>WhatsApp</a><a class="t" href="https://t.me/VVV_GROUP_GE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg>Telegram</a></nav>
-<footer class="band" style="padding-block:28px"><div class="in">
-<span>© 2026 VVV Group · 国际贸易与出口 · 格鲁吉亚 第比利斯</span>
-<nav class="langs" aria-label="Products"><a href="../georgian-saperavi-wine-supplier/" lang="en">Saperavi</a> <a href="../qvevri-amber-wine/" lang="en">Qvevri &amp; amber</a> <a href="../semi-sweet-georgian-red-wine/" lang="en">Semi-sweet reds</a> <a href="../georgian-chacha-supplier/" lang="en">Chacha</a> <a href="../georgian-tea-supplier/" lang="en">Georgian tea</a> <a href="../georgian-hazelnuts-supplier/" lang="en">Hazelnuts</a> <a href="../blog/" lang="en">Blog</a></nav>
+<footer class="band" style="padding-block:44px 30px"><div class="in">
+<a class="brand" href="../zh/"><svg viewBox="0 0 60 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M1 4h12l17 35L47 4h12L39 39 22 4h16L21 39Z"/></svg><span><b>VVV GROUP</b><small>INTERNATIONAL TRADE &amp; EXPORT</small></span></a>
 <div class="langs"><a href="../" hreflang="en" lang="en">EN</a><a href="../ru/" hreflang="ru" lang="ru">RU</a><a href="../zh/" aria-current="page" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ka/" hreflang="ka" lang="ka">ქარ</a></div>
+<nav class="flinks" aria-label="Products"><a href="../georgian-saperavi-wine-supplier/" hreflang="en">萨别拉维</a><a href="../qvevri-amber-wine/" hreflang="en">陶罐与琥珀酒</a><a href="../semi-sweet-georgian-red-wine/" hreflang="en">半甜红葡萄酒</a><a href="../georgian-chacha-supplier/" hreflang="en">恰恰</a><a href="../georgian-tea-supplier/" hreflang="en">格鲁吉亚茶</a><a href="../georgian-hazelnuts-supplier/" hreflang="en">榛子</a><a href="../blog/" hreflang="en">博客</a></nav>
+<span class="cp">© 2026 VVV Group · 国际贸易与出口 · 格鲁吉亚 第比利斯</span>
 </div></footer>
 
 <script>
@@ -349,6 +368,7 @@ const set=f=>{
 btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.f)));
 document.querySelectorAll('video[autoplay]').forEach(v=>{v.muted=true;const pl=()=>v.play().catch(()=>{});if(v.readyState>2)pl();else v.addEventListener('canplay',pl,{once:true})});
 const fab=document.getElementById('fab'),ct=document.getElementById('contact');if(fab){const vis={hero:true,ct:false};const upd=()=>fab.classList.toggle('on',!vis.hero&&!vis.ct);const io=new IntersectionObserver(es=>{es.forEach(e=>{vis[e.target===ct?'ct':'hero']=e.isIntersecting});upd()});io.observe(document.querySelector('.hero'));if(ct)io.observe(ct)}
+document.querySelectorAll('.mnp a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
 const sa=document.getElementById('showall');if(sa)sa.addEventListener('click',()=>sa.parentElement.classList.remove('clip'));
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);if(d.showModal)d.showModal();else d.setAttribute('open','')}));
 document.querySelectorAll('dialog.pd').forEach(d=>{d.addEventListener('click',e=>{if(e.target===d)d.close()});d.querySelector('[data-close]').addEventListener('click',()=>d.close())});
