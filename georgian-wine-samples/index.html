@@ -102,10 +102,10 @@ button{cursor:pointer}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 
 <button id="back" type="button">← Edit selection</button>
 <div id="summary"></div>
 <div class="inputs">
-<label>Company<input required maxlength="80" autocomplete="organization"></label>
+<label>Company<input required pattern=".*\S.*" maxlength="80" autocomplete="organization"></label>
 <label>Business type<select required><option value="">Select your channel</option><option>Importer</option><option>Distributor</option><option>Restaurant or hotel</option><option>Retailer</option><option>Other</option></select></label>
-<label>Country<input required maxlength="55" autocomplete="country-name"></label>
-<label>City<input required maxlength="55" autocomplete="address-level2"></label>
+<label>Country<input required pattern=".*\S.*" maxlength="55" autocomplete="country-name"></label>
+<label>City<input required pattern=".*\S.*" maxlength="55" autocomplete="address-level2"></label>
 <label>Website (optional)<input maxlength="90" inputmode="url" placeholder="example.com"></label>
 <label>Expected order (optional)<input maxlength="60" placeholder="Cases or bottles"></label>
 </div>
@@ -143,7 +143,7 @@ function selection(){
     const list=[...box.querySelectorAll(':checked')].map(w=>w.parentElement.textContent);
     if(list.length)lines.push(box.previousElementSibling.textContent+': '+list.join(', '));
   });
-  if(custom())lines.push('Please also suggest a premium selection for my market.');
+  if(custom())lines.push('Please suggest a premium selection for my market.');
   return lines;
 }
 const fields=[...document.querySelectorAll('.inputs input,.inputs select')];
@@ -163,6 +163,8 @@ function step(next){
 el('next').onclick=()=>step(true);
 el('back').onclick=()=>step(false);
 el('request').oninput=compose;
+el('request').onchange=compose;
+window.addEventListener('pageshow',()=>{refresh();compose()});
 el('request').onsubmit=e=>{
   e.preventDefault();
   compose();
