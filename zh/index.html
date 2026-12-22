@@ -40,6 +40,14 @@ h1,h2,h3,h4,.wgrid b,.steps b,.who b{text-wrap:balance}body:lang(zh){word-break:
 .lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:62ch}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style>
+#trade-request{margin:20px 0;padding:15px;border:1px solid #d9bc8066;border-radius:12px;color:#fbf6e8}
+#trade-request summary{cursor:pointer;font-weight:600;color:#f4d698}
+#trade-request .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px;margin:14px 0}
+#trade-request label{display:grid;gap:5px;font-size:15px;min-width:0}
+#trade-request :is(input,select){box-sizing:border-box;width:100%;min-width:0;font:16px system-ui;padding:10px;border-radius:6px;background:#fffaf0;color:#24241e;border:1px solid #cbb88e}
+#trade-request small{display:block;line-height:1.5}
+</style>
 </head>
 <body>
 
@@ -210,7 +218,7 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kisi%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article><article class="wine sig" data-cat="amber qvevri">
 <svg class="btl amber" viewBox="0 0 24 64" aria-hidden="true"><path d="M9 2h6v14c0 3 6 6 6 13v31a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V29c0-7 6-10 6-13Z"/><path class="lb" d="M4 36h16v14H4z"/><path class="hl" d="M6.5 30c0-4 2-6 4-7.5"/></svg><div class="wb"><h4>卡胡里·姆茨维瓦尼<span class="lat">Kakhuri Mtsvivani</span></h4>
 <p class="st">干型琥珀酒&nbsp;·&nbsp;13%</p>
-<p class="or">卡胡里·姆茨瓦内 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
+<p class="or">卡胡里·姆茨维瓦尼 · 卡赫季</p><ul class="chips"><li>陶罐酿造</li></ul>
 <p class="nt">臻选系列<wbr>旗舰<wbr>酒款：白<wbr>葡萄<wbr>带皮<wbr>在<wbr>陶罐<wbr>中<wbr>发酵。杏干、蜂蜜<wbr>与<wbr>香料<wbr>气息，单宁<wbr>坚实，余味<wbr>层次<wbr>丰富。</p>
 <a class="ask" href="mailto:info@vvvgroup.ge?subject=%E8%AF%A2%E4%BB%B7%3A%20Kakhuri%20Mtsvivani%20%28Signature%20Selection%29">询价 <span aria-hidden="true">→</span></a></div></article></div>
 <p class="empty" hidden>该<wbr>类别<wbr>暂无<wbr>酒款。</p>
@@ -333,6 +341,7 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 <section class="band dark contact" id="contact"><div class="in">
 <div><h2 style="color:#fbf6e8">联系<wbr>我们</h2><p>请<wbr>告知<wbr>您<wbr>的<wbr>国家、销售<wbr>渠道<wbr>和<wbr>感兴趣<wbr>的<wbr>酒款，我们<wbr>将<wbr>为<wbr>您<wbr>准备<wbr>试饮<wbr>组合<wbr>与<wbr>报价。</p>
 <ul class="crows"><li><span>微信</span><b>VLADISLAV_VVV</b></li><li><span>邮箱</span><a href="mailto:info@vvvgroup.ge">info@vvvgroup.ge</a></li><li><span>电话</span><a href="tel:+995579236479">+995 579 236 479</a></li><li><span>WhatsApp</span><a href="https://wa.me/995579236479">+995 579 236 479</a></li><li><span>Telegram</span><a href="https://t.me/VVV_GROUP_GE">@VVV_GROUP_GE</a></li><li><span>城市</span><b>格鲁吉亚 第比利斯</b></li></ul>
+<details id="trade-request" hidden><summary>填写葡萄酒询盘</summary><div class="fields"><label>需求<select><option>样品和报价</option><option>样品</option><option>报价</option></select></label><label>目的地国家<input maxlength="80"></label><label>销售渠道<input maxlength="80"></label><label>葡萄酒或风格<input maxlength="80"></label></div><small>点击邮件或 WhatsApp 按钮即可打开草稿，请核对后发送。</small></details>
 <div class="cacts"><a class="btn p" href="mailto:info@vvvgroup.ge?subject=%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E8%91%A1%E8%90%84%E9%85%92%E8%AF%A2%E4%BB%B7">发送<wbr>邮件 <span aria-hidden="true">→</span></a><a class="btn wa" href="https://wa.me/995579236479"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>WhatsApp</a><a class="btn tg" href="https://t.me/VVV_GROUP_GE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg>Telegram</a></div></div>
 <figure class="qr" style="margin:0"><img src="../assets/wechat-qr.png" alt="WeChat QR: VLADISLAV_VVV" width="400" height="400"><p>扫码<wbr>添加<wbr>微信</p><small>WeChat ID: VLADISLAV_VVV</small></figure>
 </div></section>
@@ -399,5 +408,6 @@ let a=analyse(el);for(let it=0;it<5&&a.s>0;it++){let best=null,bs=a.s;
 let tm;const go=()=>{clearTimeout(tm);tm=setTimeout(run,120)};
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(run);else addEventListener('load',run);
 addEventListener('resize',go)})();</script>
+<script src="../assets/enquiry.js"></script>
 </body>
 </html>
