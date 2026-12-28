@@ -47,7 +47,15 @@ h1,h2,h3,h4,.wgrid b,.steps b,.who b{text-wrap:balance}body:lang(zh){word-break:
 #trade-request :is(input,select){box-sizing:border-box;width:100%;min-width:0;font:16px system-ui;padding:10px;border-radius:6px;background:#fffaf0;color:#24241e;border:1px solid #cbb88e}
 #trade-request small{display:block;line-height:1.5}
 </style>
-</head>
+<style>
+.vvv-mail{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px 48px;text-align:left;background:#0d2b24;color:#fff;padding:18px 20px;border-radius:6px}
+.vvv-mail a{display:block;min-width:0;overflow-wrap:anywhere;font-size:16px;line-height:1.5;text-decoration:none;color:#fff}
+.vvv-mail a:hover,.vvv-mail a:focus-visible{text-decoration:underline}
+.vvv-mail small{display:block;color:#efcd89;font-size:14px}
+.crows li.vvv-address{grid-template-columns:minmax(0,1fr);gap:4px}
+.crows .vvv-address:first-of-type a{color:#efcd89}
+@media(max-width:440px){.vvv-mail{padding:16px 12px}.vvv-mail a,.crows .vvv-address a{font-size:15px}}
+</style></head>
 <body>
 
 <style>
@@ -339,7 +347,7 @@ header nav a,.brand small,header .btn{white-space:nowrap}header .in>*{flex-shrin
 </style>
 <section class="band dark contact" id="contact"><div class="in">
 <div><h2 style="color:#fbf6e8">კონტაქტი</h2><p>მოგვწერეთ თქვენი ქვეყანა, გაყიდვების არხი და რომელი ღვინოები გაინტერესებთ, და მოვამზადებთ სადეგუსტაციო ნაკრებსა და შეთავაზებას.</p>
-<ul class="crows"><li><span>ელფოსტა</span><a href="mailto:info@vvvgroup.ge">info@vvvgroup.ge</a></li><li><span>ტელეფონი</span><a href="tel:+995579236479">+995 579 236 479</a></li><li><span>WhatsApp</span><a href="https://wa.me/995579236479">+995 579 236 479</a></li><li><span>Telegram</span><a href="https://t.me/VVV_GROUP_GE">@VVV_GROUP_GE</a></li><li><span>WeChat</span><b>VLADISLAV_VVV</b></li><li><span>ქალაქი</span><b>თბილისი, საქართველო</b></li></ul>
+<ul class="crows"><li class="vvv-address"><span>ექსპორტი და დისტრიბუცია</span><a href="mailto:export@trade.vvvgroup.ge">export@trade.vvvgroup.ge</a></li><li class="vvv-address"><span>ზოგადი კითხვები</span><a href="mailto:info@vvvgroup.ge">info@vvvgroup.ge</a></li><li><span>ტელეფონი</span><a href="tel:+995579236479">+995 579 236 479</a></li><li><span>WhatsApp</span><a href="https://wa.me/995579236479">+995 579 236 479</a></li><li><span>Telegram</span><a href="https://t.me/VVV_GROUP_GE">@VVV_GROUP_GE</a></li><li><span>WeChat</span><b>VLADISLAV_VVV</b></li><li><span>ქალაქი</span><b>თბილისი, საქართველო</b></li></ul>
 <details id="trade-request" hidden><summary>ღვინის მოთხოვნის მომზადება</summary><div class="fields"><label>რა გაინტერესებთ<select><option>ნიმუშები და ფასები</option><option>ნიმუშები</option><option>ფასები</option></select></label><label>მიწოდების ქვეყანა<input maxlength="80"></label><label>გაყიდვების არხი<input maxlength="80"></label><label>ღვინოები ან სტილები<input maxlength="80"></label></div><small>ელფოსტა და WhatsApp გახსნის შეტყობინების მონახაზს. გაგზავნამდე გადაამოწმეთ ტექსტი.</small></details>
 <div class="cacts"><a class="btn p" href="mailto:info@vvvgroup.ge?subject=%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%9D%E1%83%95%E1%83%9C%E1%83%90%20%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%A3%E1%83%9A%20%E1%83%A6%E1%83%95%E1%83%98%E1%83%9C%E1%83%9D%E1%83%96%E1%83%94">მოგვწერეთ <span aria-hidden="true">→</span></a><a class="btn wa" href="https://wa.me/995579236479"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>WhatsApp</a><a class="btn tg" href="https://t.me/VVV_GROUP_GE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg>Telegram</a></div></div>
 <figure class="qr" style="margin:0"><img src="../assets/wechat-qr.png" alt="WeChat QR: VLADISLAV_VVV" width="400" height="400"><p><span>დაასკანერეთ, რომ დაგვამატოთ <span class="nw">WeChat-ში</span></span></p><small>WeChat ID: VLADISLAV_VVV</small></figure>
@@ -365,7 +373,7 @@ footer .langs a{color:#9fb0a7}
 <a class="brand" href="../ka/"><svg viewBox="0 0 60 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M1 4h12l17 35L47 4h12L39 39 22 4h16L21 39Z"/></svg><span><b>VVV GROUP</b><small>INTERNATIONAL TRADE &amp; EXPORT</small></span></a>
 <div class="langs"><a href="../" hreflang="en" lang="en">EN</a><a href="../ru/" hreflang="ru" lang="ru">RU</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ka/" aria-current="page" hreflang="ka" lang="ka">ქარ</a></div>
 <nav class="flinks" aria-label="Products"><a href="../georgian-saperavi-wine-supplier/" hreflang="en">საფერავი</a><a href="../qvevri-amber-wine/" hreflang="en">ქვევრი და ქარვისფერი</a><a href="../semi-sweet-georgian-red-wine/" hreflang="en">ნახევრად ტკბილი წითელი</a><a href="../georgian-chacha-supplier/" hreflang="en">ჭაჭა</a><a href="../georgian-tea-supplier/" hreflang="en">ქართული ჩაი</a><a href="../georgian-hazelnuts-supplier/" hreflang="en">თხილი</a><a href="../blog/" hreflang="en">ბლოგი</a></nav>
-<span class="cp">© 2026 VVV Group · საერთაშორისო ვაჭრობა და ექსპორტი · თბილისი, საქართველო</span>
+<div class="vvv-mail"><a href="mailto:export@trade.vvvgroup.ge"><small>ექსპორტი და დისტრიბუცია</small>export@trade.vvvgroup.ge</a><a href="mailto:info@vvvgroup.ge"><small>ზოგადი კითხვები</small>info@vvvgroup.ge</a></div><span class="cp">© 2026 VVV Group · საერთაშორისო ვაჭრობა და ექსპორტი · თბილისი, საქართველო</span>
 </div></footer>
 
 <script>
